@@ -4,4 +4,4 @@ Welcome to the deepNet wiki!
 **use double [ ] to create a new entry
 ***[[ThisIsATest]]
 **use a single [ ] to link to www
-***[www.google.com]
+***[http://www.google.com]
