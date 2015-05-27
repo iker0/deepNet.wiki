@@ -11,7 +11,7 @@
 ** synthesize hand-written digits
 **http://arxiv.org/abs/1502.04623
 
-*LRCN
+*[[LRCN]]
 **2014, Darrell, Long-term Recurrent Convolutional Networks
 **visual to text by
 ***2 CNN->LSTM
