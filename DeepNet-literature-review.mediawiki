@@ -1,4 +1,4 @@
-* correspondence  
+* [[correspondence]]  
 * highorder (scene, region, layout) regularized deepNet for unsupervised RGBD/pointCloud seg 
 ** keywords: [[paper_regularization]], [[paper_object_proposal]], [[Paper_Multi-path_nets]]
 [[paper_Human-computer_collaboration:gaze_for_vision]]
@@ -10,6 +10,8 @@
 * Integration of DPM and CNN
 ** [http://arxiv.org/pdf/1411.5309.pdf 2014, Fergus, End-to-End Integration of a Convolutional Network, Deformable Parts Model and Non-Maximum Suppression]
 ** [http://www.cs.berkeley.edu/~rbg/papers/cvpr15/dpdpm.pdf 2014, Girshick, Deformable Part Models are Convolutional Neural Networks]
+**2015 March, Darrel, Fully Convolutional Networks for Semantic Segmentation
+*** [http://arxiv.org/pdf/1411.4038.pdf]
 
 == Influential ==
 * RCNN
