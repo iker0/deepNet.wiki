@@ -8,7 +8,8 @@
 ** keywords: [[paper_regularization]], [[paper_object_proposal]], [[Paper_Multi-path_nets]]
 [[paper_Human-computer_collaboration:gaze_for_vision]]
 ** Multi paths regularize each other
-
+**Multipath for Multi resolution 
+** a net at the end to integrate multi streams
 ----
 == High potential ==
 * [[DRAW]]
@@ -47,3 +48,7 @@
 *[http://arxiv.org/pdf/1409.4842v1.pdf GoogLeNet Inception]
 **2014, Going deeper with convolutions
 **won the 2014 ImageNet
+
+== Other ==
+* Seg on BSD 500
+** E.g., [http://mc.eistar.net/uploadfiles/papers/DeepContour_cvpr15.pdf DeepContour], [http://arxiv.org/pdf/1412.1123.pdf DeepEdge]
