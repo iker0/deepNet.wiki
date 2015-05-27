@@ -5,6 +5,11 @@
 
 
 ----
+== High potential ==
+
+* Integration of DPM and CNN
+** [http://arxiv.org/pdf/1411.5309.pdf 2014, Fergus, End-to-End Integration of a Convolutional Network, Deformable Parts Model and Non-Maximum Suppression]
+** [http://www.cs.berkeley.edu/~rbg/papers/cvpr15/dpdpm.pdf 2014, Girshick, Deformable Part Models are Convolutional Neural Networks]
 
 == Influential ==
 * RCNN
