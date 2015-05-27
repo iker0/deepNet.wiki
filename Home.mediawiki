@@ -8,5 +8,5 @@ Welcome to the deepNet wiki!
 ***[http://www.google.com]
 ***[http://www.google.com  a link to google]
 ----
-[[DeepNet literature review]]
-[[Tutorials]]
+*[[DeepNet literature review]]
+*[[Tutorials]]
