@@ -1,2 +1,7 @@
 Welcome to the deepNet wiki!
-*[[ThisIsATest]]
+*Tips:
+**Choose MediaWiki in the Edit Mode
+**use double [ ] to create a new entry
+***[[ThisIsATest]]
+**use a single [ ] to link to www
+***[www.google.com]
