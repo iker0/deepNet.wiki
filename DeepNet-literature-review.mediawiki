@@ -1,5 +1,6 @@
+
 *metric learning?
-* facial expression synthesis; gaze synthesis
+* facial expression synthesis; gaze synthesis (why state-of-the-art use random forest instead?)
 **How strong is the representation power of deepNet? Is it possible to generate a new eye rectangle given an eye rectangle?
 *painting style transformation
 **combining [http://arxiv.org/pdf/1311.3715.pdf visual style recognition] and [[DRAW]] and TransferNet ?
@@ -52,5 +53,18 @@
 **won the 2014 ImageNet
 
 == Other ==
+*Face
+** facial point detection
+***2013, X. Wang, http://mmlab.ie.cuhk.edu.hk/archive/CNN_FacePoint.htm
+**face ID verification 
+***2014, X. Wang, Deep learning face representation from predicting 10,000 classes
+**X wang: http://www.ee.cuhk.edu.hk/~xgwang/, https://scholar.google.com/citations?user=-B5JgjsAAAAJ&hl=zh-TW&oi=sra
 * Seg on BSD 500
 ** E.g., [http://mc.eistar.net/uploadfiles/papers/DeepContour_cvpr15.pdf DeepContour], [http://arxiv.org/pdf/1412.1123.pdf DeepEdge]
+* crowd seg
+**2014, X. Wang, Fully Convolutional Neural Networks for Crowd Segmentation
+*** any size of input test image 
+*** directly output a map indicating the crowds
+*image retrieval: input a sentence and find an image from database for you
+**Hinton: http://www.cs.toronto.edu/~fritz/absps/esann-deep-final.pdf
+** a review in MM 14: http://research.larc.smu.edu.sg/mlg/papers/MM14-fp336-hoi.pdf
