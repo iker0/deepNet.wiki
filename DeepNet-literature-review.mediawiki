@@ -1,4 +1,12 @@
-*highorder (scene, region, layout) regularized deepNet for unsupervised RGBD/pointCloud seg 
-**keywords: [[paper_regularization]], [[paper_object_proposal]]
+* highorder (scene, region, layout) regularized deepNet for unsupervised RGBD/pointCloud seg 
+** keywords: [[paper_regularization]], [[paper_object_proposal]]
 [[paper_Human-computer_collaboration:gaze_for_vision]]
 
+
+----
+
+== Influential ==
+* RCNN
+** 2014, Darrell-Malik, Rich feature Hierarchies for Accurate object detection and semantic segmentation
+** input images -> ''region proposal -> warp'' -> CNN -> classifier
+** key result: mAP on VOC 2007 = 48% 
