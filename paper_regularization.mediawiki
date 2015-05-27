@@ -1,3 +1,6 @@
 *stochastic pooling
 **2013, Fergus, Stochastic Pooling for Regularization of Deep Convolutional Neural Networks
-*
+*dropout
+**2012, Hinton, Improving neural networks by preventing co-adaptation of feature detectors 
+*Maxout 
+**2013, Maxout Networks
