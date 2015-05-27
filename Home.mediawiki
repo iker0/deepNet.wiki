@@ -9,3 +9,4 @@ Welcome to the deepNet wiki!
 ***[http://www.google.com  a link to google]
 ----
 [[DeepNet literature review]]
+[[Tutorials]]
