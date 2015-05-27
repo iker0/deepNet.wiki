@@ -1,4 +1,7 @@
 * facial expression synthesis; gaze synthesis
+**How strong is the representation power of deepNet? Is it possible to generate a new eye rectangle given an eye rectangle?
+*painting style transformation
+**combining [http://arxiv.org/pdf/1311.3715.pdf visual style recognition] and [[DRAW]] and TransferNet ?
 * [[correspondence]]  
 * highorder (scene, region, layout) regularized deepNet for unsupervised RGBD/pointCloud seg 
 ** keywords: [[paper_regularization]], [[paper_object_proposal]], [[Paper_Multi-path_nets]]
@@ -7,7 +10,7 @@
 
 ----
 == High potential ==
-* Draw
+* [[DRAW]]
 ** 2015, Google DeepMind, DRAW: A RECURRENT NEURAL NETWORK FOR IMAGE GENERATION
 ** synthesize hand-written digits
 **http://arxiv.org/abs/1502.04623
