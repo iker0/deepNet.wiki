@@ -6,4 +6,4 @@ Welcome to the deepNet wiki!
 ***[[ThisIsATest | This is a link to the above test entry]]
 **use a single [ ] to link to www
 ***[http://www.google.com]
-***[http://www.google.com | a link to google]
+***[http://www.google.com  a link to google]
