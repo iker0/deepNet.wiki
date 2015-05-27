@@ -1,3 +1,4 @@
+* facial expression synthesis; gaze synthesis
 * [[correspondence]]  
 * highorder (scene, region, layout) regularized deepNet for unsupervised RGBD/pointCloud seg 
 ** keywords: [[paper_regularization]], [[paper_object_proposal]], [[Paper_Multi-path_nets]]
