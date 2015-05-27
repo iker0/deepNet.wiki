@@ -1,3 +1,8 @@
+*[https://scholar.google.com.sg/citations?user=B_5DFeMAAAAJ&hl=en Goh's papers]:
+**DeepHash: 2015, http://arxiv.org/pdf/1501.04711.pdf
+**2013, NIPS, Top-down regularization of deep belief networks
+**2015, Co-Regularized Deep Representations for Video Summarization
+ 
 *stochastic pooling
 **2013, Fergus, Stochastic Pooling for Regularization of Deep Convolutional Neural Networks
 *dropout
