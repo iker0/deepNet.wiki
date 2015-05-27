@@ -1,6 +1,6 @@
 * correspondence  
 * highorder (scene, region, layout) regularized deepNet for unsupervised RGBD/pointCloud seg 
-** keywords: [[paper_regularization]], [[paper_object_proposal]]
+** keywords: [[paper_regularization]], [[paper_object_proposal]], [[Paper_Multi-path_nets]]
 [[paper_Human-computer_collaboration:gaze_for_vision]]
 
 
