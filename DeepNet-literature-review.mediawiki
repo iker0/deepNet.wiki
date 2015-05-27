@@ -6,6 +6,18 @@
 
 ----
 == High potential ==
+* Draw
+** 2015, Google DeepMind, DRAW: A RECURRENT NEURAL NETWORK FOR IMAGE GENERATION
+** synthesize hand-written digits
+**http://arxiv.org/abs/1502.04623
+
+*LRCN
+**2014, Darrell, Long-term Recurrent Convolutional Networks
+**visual to text by
+***2 CNN->LSTM
+***CNN->LSTM
+***CRF->LSTM
+**http://jeffdonahue.com/lrcn/
 
 * Integration of DPM and CNN
 ** [http://arxiv.org/pdf/1411.5309.pdf 2014, Fergus, End-to-End Integration of a Convolutional Network, Deformable Parts Model and Non-Maximum Suppression]
@@ -26,3 +38,7 @@
 **Goal: adapt a net trained on the source task to a target task
 **approach: concatenate adaptation layers trained on the target task
 **[http://www.csc.kth.se/cvap/cvg/rg/materials/hossein_009_slides.pdf]
+
+*[http://arxiv.org/pdf/1409.4842v1.pdf GoogLeNet Inception]
+**2014, Going deeper with convolutions
+**won the 2014 ImageNet
