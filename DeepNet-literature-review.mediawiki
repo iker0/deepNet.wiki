@@ -35,6 +35,10 @@
 *** [http://arxiv.org/pdf/1411.4038.pdf]
 
 == Influential ==
+*AlexNet
+**2012, Alex Krizhevsky, Ilya Sutskever, Geoffrey E. Hinton, ImageNet Classification with Deep Convolutional Neural Networks
+**http://www.cs.toronto.edu/~fritz/absps/imagenet.pdf
+
 * RCNN
 ** 2014, Darrell-Malik, Rich feature Hierarchies for Accurate object detection and semantic segmentation
 ** input images -> ''region proposal -> warp'' -> CNN -> classifier
