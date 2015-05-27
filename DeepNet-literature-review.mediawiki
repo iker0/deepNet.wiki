@@ -10,6 +10,8 @@
 ** Multi paths regularize each other
 **Multipath for Multi resolution 
 ** a net at the end to integrate multi streams
+** net graph: a graph where each node is a net
+** multi path for multi generation/discrimination 
 ----
 == High potential ==
 * [[DRAW]]
