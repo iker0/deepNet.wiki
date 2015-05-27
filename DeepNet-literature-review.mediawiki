@@ -1,3 +1,4 @@
+*metric learning?
 * facial expression synthesis; gaze synthesis
 **How strong is the representation power of deepNet? Is it possible to generate a new eye rectangle given an eye rectangle?
 *painting style transformation
