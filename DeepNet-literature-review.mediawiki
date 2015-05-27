@@ -1,3 +1,4 @@
+* correspondence  
 * highorder (scene, region, layout) regularized deepNet for unsupervised RGBD/pointCloud seg 
 ** keywords: [[paper_regularization]], [[paper_object_proposal]]
 [[paper_Human-computer_collaboration:gaze_for_vision]]
@@ -10,3 +11,11 @@
 ** 2014, Darrell-Malik, Rich feature Hierarchies for Accurate object detection and semantic segmentation
 ** input images -> ''region proposal -> warp'' -> CNN -> classifier
 ** key result: mAP on VOC 2007 = 48% 
+** [http://www.csc.kth.se/cvap/cvg/rg/materials/hossein_009_slides.pdf]
+** [http://www.cs.berkeley.edu/~rbg/ code]
+
+*transfer net
+**2014, J Sivic, Learning and Transferring Mid-level image representations using convolutional neural networks
+**Goal: adapt a net trained on the source task to a target task
+**approach: concatenate adaptation layers trained on the target task
+**[http://www.csc.kth.se/cvap/cvg/rg/materials/hossein_009_slides.pdf]
