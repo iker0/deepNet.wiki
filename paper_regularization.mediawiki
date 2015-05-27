@@ -1,0 +1,3 @@
+*stochastic pooling
+**2013, Fergus, Stochastic Pooling for Regularization of Deep Convolutional Neural Networks
+*
