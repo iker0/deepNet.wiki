@@ -1,4 +1,7 @@
-*[https://sites.google.com/site/deeplearningcvpr2014/ CVPR 2014 tutorials] 
 *[http://karpathy.github.io/2015/05/21/rnn-effectiveness/ karpathy 2015.5.21]
 *[http://caffe.berkeleyvision.org/ caffe documentation]
 **DIY deep learning for vision
+*X. Wang's class in 2015
+**https://piazza.com/cuhk.edu.hk/spring2015/eleg5040/resources
+*[https://sites.google.com/site/deeplearningcvpr2014/ CVPR 2014 tutorials] 
+*MIT book inpreparation: https://www.iro.umontreal.ca/~bengioy/DLbook/
