@@ -1,0 +1,3 @@
+**2014, Going deeper with convolutions
+**won the 2014 ImageNet
+**http://arxiv.org/pdf/1409.4842v1.pdf 
