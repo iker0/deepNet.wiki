@@ -1,5 +1,6 @@
 *SDS two stream net
 **2014, Bharath Hariharan, Pablo Arbeláez, Ross Girshick, Jitendra Malik, Simultaneous Detection and Segmentation 
+**Bounding box + object seg 
 **http://www.eecs.berkeley.edu/Research/Projects/CS/vision/shape/sds/
 
 *[[GoogLeNet Inception]]
@@ -14,3 +15,15 @@
 ***CNN->LSTM
 ***CRF->LSTM
 **http://jeffdonahue.com/lrcn/
+
+*[[RAPID]]
+**ACMMM 14, Adobe, RAPID: Rating Pictorial Aesthetics using Deep Learning
+** a new regularization by ...?
+**a aesthetic stream and a style stream
+**global and fine-grained views
+**http://delivery.acm.org/10.1145/2660000/2654927/p457-lu.pdf?ip=169.231.2.200&id=2654927&acc=ACTIVE%20SERVICE&key=CA367851C7E3CE77%2E022A0CC51A76093F%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35&CFID=514825264&CFTOKEN=66729998&__acm__=1432713525_b9e54ca7443f395a2208613e3c484af3
+
+*Obj+Part
+** 2015 May, Adobe+Yuille, Joint Object and Part Segmentation using Deep Learned Potentials
+** a 2 stream net with object stream and part stream, combined with fully-connected CRF 
+**http://arxiv.org/pdf/1505.00276.pdf
