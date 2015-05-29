@@ -1,4 +1,5 @@
-
+*learning for matting using synthetic data?
+**see how people use synthetic data to train a [http://arxiv.org/pdf/1504.06852v2.pdf optical flow net]
 *metric learning?
 * facial expression synthesis; gaze synthesis (why state-of-the-art use random forest instead?)
 **How strong is the representation power of deepNet? Is it possible to generate a new eye rectangle given an eye rectangle?
