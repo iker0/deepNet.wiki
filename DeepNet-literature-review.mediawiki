@@ -1,5 +1,5 @@
 *learning for matting using synthetic data?
-**see how people use synthetic data to train a [http://arxiv.org/pdf/1504.06852v2.pdf optical flow net]
+**see how people use synthetic data to train a [[flowNet]]
 ***opengl to generate materials with different transparency for training?
 **randomly mask ground truth alpha (set as unknown) in the patch for training
 *metric learning?
