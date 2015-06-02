@@ -18,6 +18,11 @@
 ** multi path for multi generation/discrimination 
 ----
 == High potential ==
+*[arxiv.org/pdf/1410.3916 memory networks]
+**ICLR15, facebook
+**reason and inference with a long term memory unit 
+**[http://arxiv.org/pdf/1503.08895 Weakly supervised memory networks], 2015, Apr
+
 * [[DRAW]]
 ** 2015, Google DeepMind, DRAW: A RECURRENT NEURAL NETWORK FOR IMAGE GENERATION
 ** synthesize hand-written digits
