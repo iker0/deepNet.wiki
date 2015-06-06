@@ -3,6 +3,8 @@
 **see how people use synthetic data to train a [[flowNet]]
 ***opengl to generate materials with different transparency for training?
 **randomly mask ground truth alpha (set as unknown) in the patch for training
+**[http://papers.nips.cc/paper/4686-image-denoising-and-inpainting-with-deep-neural-networks.pdf NIPS12: Inpainting using Autoencoder]
+**[http://www.cv-foundation.org/openaccess/content_cvpr_2013/papers/Schuler_A_Machine_Learning_2013_CVPR_paper.pdf CVPR13: Multi-layer-perceptron for non-blind debluring], matting is more difficult because it is blind, i.e., alpha is unknown.
 *metric learning?
 * facial expression synthesis; gaze synthesis (why state-of-the-art use random forest instead?)
 **How strong is the representation power of deepNet? Is it possible to generate a new eye rectangle given an eye rectangle?
