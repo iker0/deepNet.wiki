@@ -1,4 +1,4 @@
-*[http://graduatestudents.ucmerced.edu/sliu32/files/0758.pdf regularize training step using CRF 
+*[http://graduatestudents.ucmerced.edu/sliu32/files/0758.pdf regularize training step using CRF] 
 **CVPR15 M.H. Yang
 **pairwise term can be trained using the same net for uanary term
 ***matting propagation coefficient could be trained!
