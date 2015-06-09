@@ -49,6 +49,8 @@
 == Influential ==
 *[http://arxiv.org/abs/1411.4038 FCN (Fully convolutional Network) for segmentation]
 **2014 Nov
+**A similar segmentation paper also in 2014: Fully Convolutional Neural Networks for Crowd Segmentation
+**By replacing the fully connected layers in CNN with 1 by 1 convolution kernels, FCNN takes whole images as inputs and directly outputs segmentation maps
 *[http://www.image-net.org/challenges/LSVRC/2014/slides/sppnet_ilsvrc2014.pdf 2014 SPP net]
 ** add SPM (spatial pyramid pooling) in between CNN and SVM
 ** The additional pooling step enable input images with different resolutions 
