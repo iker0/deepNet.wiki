@@ -1,3 +1,13 @@
+*[http://graduatestudents.ucmerced.edu/sliu32/files/0758.pdf regularize training step using CRF 
+**CVPR15 M.H. Yang
+**pairwise term can be trained using the same net for uanary term
+***matting propagation coefficient could be trained!
+***how about high-order term?
+**a nonparametric prior as an additional input of the network to regularize the network
+**integrate the nonparametric prior (which is a global facial prior) into the learning model. The global facial prior is estimated by transferring labeling masks from exemplars through landmark detection.
+**trains this CNN with two distinct losses (one for unary and the other for pairwise) through multi-objective
+optimization
+
 *[https://scholar.google.com.sg/citations?user=B_5DFeMAAAAJ&hl=en Goh's papers]:
 **DeepHash: 2015, http://arxiv.org/pdf/1501.04711.pdf
 **2013, NIPS, Top-down regularization of deep belief networks
