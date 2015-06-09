@@ -47,6 +47,8 @@
 *** [http://arxiv.org/pdf/1411.4038.pdf]
 
 == Influential ==
+*[http://arxiv.org/abs/1411.4038 FCN (Fully convolutional Network) for segmentation]
+**2014 Nov
 *[http://www.image-net.org/challenges/LSVRC/2014/slides/sppnet_ilsvrc2014.pdf 2014 SPP net]
 ** add SPM (spatial pyramid pooling) in between CNN and SVM
 ** The additional pooling step enable input images with different resolutions 
