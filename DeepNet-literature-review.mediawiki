@@ -70,6 +70,9 @@
 **2014, Going deeper with convolutions
 **won the 2014 ImageNet
 
+*[http://arxiv.org/abs/1312.6229 2013 overfeat]
+** patch-training and image-testing strategy 
+
 == Other ==
 *Face
 ** facial point detection
