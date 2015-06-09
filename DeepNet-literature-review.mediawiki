@@ -49,7 +49,7 @@
 == Influential ==
 *[http://www.image-net.org/challenges/LSVRC/2014/slides/sppnet_ilsvrc2014.pdf 2014 SPP net]
 ** add SPM (spatial pyramid pooling) in between CNN and SVM
-
+** The additional pooling step enable input images with different resolutions 
 *AlexNet
 **2012, Alex Krizhevsky, Ilya Sutskever, Geoffrey E. Hinton, ImageNet Classification with Deep Convolutional Neural Networks
 **http://www.cs.toronto.edu/~fritz/absps/imagenet.pdf
