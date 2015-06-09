@@ -1,3 +1,4 @@
+*Object instance/class discovery 
 *simultaneous single image depth+obj?
 *learning for matting using synthetic data?
 **see how people use synthetic data to train a [[flowNet]]
