@@ -10,3 +10,4 @@ Welcome to the deepNet wiki!
 ----
 *[[DeepNet literature review]]
 *[[Tutorials]]
+*[http://www.csdn.net/article/2015-05-21/2824742 DMLC]: Distributed Machine Learning Common
