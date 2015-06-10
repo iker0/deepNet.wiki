@@ -1,0 +1,5 @@
+*[http://arxiv.org/pdf/1505.00687.pdf Learning to track]
+**2015 May, Unsupervised Learning of Visual Representations using Videos
+**Given millions of tracked patches in videos, train Siamese-triplet Network to rank relevancy 
+**the net is not ImageNet-supervised
+
