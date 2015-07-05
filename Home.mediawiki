@@ -9,6 +9,7 @@ Welcome to the deepNet wiki!
 ***[http://www.google.com  a link to google]
 ----
 *[[DeepNet literature review]]
+*[http://places.csail.mit.edu/index.html MIT Scene recognition page]
 *[[Tutorials]]
-*[[Blogers]]
+*[[Bloggers]]
 *[http://www.csdn.net/article/2015-05-21/2824742 DMLC]: Distributed Machine Learning Common
