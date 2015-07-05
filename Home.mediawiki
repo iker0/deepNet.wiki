@@ -11,5 +11,5 @@ Welcome to the deepNet wiki!
 *[[DeepNet literature review]]
 *[http://places.csail.mit.edu/index.html MIT Scene recognition page]
 *[[Tutorials]]
-*[[Bloggers]]
+*[[Blogers]]
 *[http://www.csdn.net/article/2015-05-21/2824742 DMLC]: Distributed Machine Learning Common
