@@ -1,0 +1,2 @@
+*[http://places.csail.mit.edu/index.html MIT Scene recognition page]
+*[https://github.com/jcjohnson/cnn-vis cnn-vis]: google's inception
