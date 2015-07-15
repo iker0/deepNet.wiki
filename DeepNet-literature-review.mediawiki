@@ -22,8 +22,11 @@
 ** net graph: a graph where each node is a net
 ** multi path for multi generation/discrimination 
 ----
+== Segmentation == 
+*[http://www.robots.ox.ac.uk/~szheng/CRFasRNN.html CRF as RNN]
+
 == High potential ==
-*[arxiv.org/pdf/1410.3916 memory networks]
+*[http://arxiv.org/pdf/1410.3916 Memory networks]
 **ICLR15, facebook
 **reason and inference with a long term memory unit 
 **[http://arxiv.org/pdf/1503.08895 Weakly supervised memory networks], 2015, Apr
