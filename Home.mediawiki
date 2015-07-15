@@ -13,3 +13,7 @@ Welcome to the deepNet wiki!
 *[[Tutorials]]
 *[[Blogers]]
 *[http://www.csdn.net/article/2015-05-21/2824742 DMLC]: Distributed Machine Learning Common
+
+----
+*Commercial example 
+**[http://www.ueexchange.org/pinterest-improves-related-pins-with-deep-learning-plans-product-recommendations-using-object-recognition/ Pinterest]
