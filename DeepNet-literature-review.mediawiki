@@ -81,6 +81,8 @@
 *[http://arxiv.org/abs/1312.6229 2013 overfeat]
 ** patch-training and image-testing strategy 
 
+*[[DBN]]
+
 == Other ==
 *Face
 ** facial point detection
