@@ -59,7 +59,7 @@
 ** add SPM (spatial pyramid pooling) in between CNN and SVM
 ** The additional pooling step enable input images with different resolutions 
 *AlexNet
-**2012, Alex Krizhevsky, Ilya Sutskever, Geoffrey E. Hinton, ImageNet Classification with Deep Convolutional Neural Networks
+**2012, Alex Krizhevsky, Ilya Sutskever, Geoffrey E. Hinton, 2014 winner of ImageNet Classification with Deep Convolutional Neural Networks
 **http://www.cs.toronto.edu/~fritz/absps/imagenet.pdf
 * RCNN
 ** 2014, Darrell-Malik, Rich feature Hierarchies for Accurate object detection and semantic segmentation
