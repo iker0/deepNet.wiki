@@ -1,0 +1,2 @@
+[http://deeplearning.net/tutorial/DBN.html Deep belief network] stacked RBMs ([http://deeplearning.net/tutorial/rbm.html Restricted Boltzmann Machine]) together to build a deep structure.
+Hinton showed in 2006 that each layer can be pre-trained separately.
