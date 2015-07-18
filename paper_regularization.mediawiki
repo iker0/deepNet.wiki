@@ -1,7 +1,8 @@
 *[http://gpu4vision.icg.tugraz.at/papers/2014/ranftl_gcpr2014.pdf pairwise term can be trained]
 *[http://graduatestudents.ucmerced.edu/sliu32/files/0758.pdf regularize training phase using nonparametric prior] 
 **CVPR15 M.H. Yang
-**pairwise terms can be trained using the same net for uanary term
+**pairwise terms can be trained using the same net for unary term
+***because similarity between two pixels can be trained
 ***matting propagation coefficient could be trained!?
 ***how about high-order term?
 **a nonparametric prior as an additional input of the network to regularize the network
