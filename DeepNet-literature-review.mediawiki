@@ -28,6 +28,9 @@
 **[http://arxiv.org/pdf/1503.02351.pdf Fully connected deep structured networks]
 **[http://arxiv.org/pdf/1504.01013v2.pdf Efficient Piecewise Training of Deep Structured Models for Semantic Segmentation]
 == High potential ==
+*[http://vcl.ucsd.edu/~sxie/2014/09/12/dsn-project/ Deeply supervised nets]
+**fast e.g., on segmentation (http://arxiv.org/abs/1504.06375)
+
 *[http://arxiv.org/pdf/1410.3916 Memory networks]
 **ICLR15, facebook
 **reason and inference with a long term memory unit 
