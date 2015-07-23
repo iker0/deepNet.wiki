@@ -3,4 +3,4 @@
 **[http://www.cs.berkeley.edu/~jonlong/long_nips14_poster.pdf]
 * stereo, optical flow, ...
 **[[flowNet]]
-**[http://arxiv.org/pdf/1506.06825.pdf DeepStereo: Learning to Predict New Views from the World’s Imagery]
+**[[DeepStereo]]
