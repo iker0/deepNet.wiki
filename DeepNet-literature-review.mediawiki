@@ -76,6 +76,8 @@
 *** [http://zhangliliang.com/2014/11/28/paper-note-fcn-segment/]
 *** [http://nbviewer.ipython.org/github/BVLC/caffe/blob/master/examples/net_surgery.ipynb]
 
+*RNN to replace CNN
+**[http://arxiv.org/pdf/1505.00393.pdf ReNet]
 == Influential ==
 *[http://arxiv.org/abs/1411.4038 FCN (Fully convolutional Network) for segmentation]
 **2014 Nov
