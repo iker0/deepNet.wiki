@@ -16,6 +16,7 @@
 **[http://papers.nips.cc/paper/4686-image-denoising-and-inpainting-with-deep-neural-networks.pdf NIPS12: Inpainting using Autoencoder]
 ***[https://github.com/BVLC/caffe/blob/master/examples/mnist/mnist_autoencoder.prototxt an example for setting up autoencoder in caffe]
 **[http://www.cv-foundation.org/openaccess/content_cvpr_2013/papers/Schuler_A_Machine_Learning_2013_CVPR_paper.pdf CVPR13: Multi-layer-perceptron for non-blind debluring], matting is more difficult because it is blind, i.e., alpha is unknown.
+**Train a net to decompose a pixel into fg and bg? See "graphics code" in the rendering net [http://arxiv.org/pdf/1503.03167v4.pdf Deep Convolutional Inverse Graphics Network].
 *metric learning?
 * facial expression synthesis; gaze synthesis (why state-of-the-art use random forest instead?)
 **How strong is the representation power of deepNet? Is it possible to generate a new eye rectangle given an eye rectangle?
