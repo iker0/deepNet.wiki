@@ -1,4 +1,12 @@
-
+== general questions ==
+*What's a good network for a CV problem? E.g., on comp. photography
+*How to generalize the trained model given a fixed number of training data? 
+** data augmentation. regularization.
+*How to cleverly combine DNN with probabilistic models and prior knowledge?
+*Is DNN only able to extract low-level features but not able to do complex reasoning? 
+**RNN
+*efficienty
+== possible topics==
 *Object instance/class discovery 
 *simultaneous single image depth+obj?
 *learning for matting using synthetic data?
@@ -22,10 +30,11 @@
 ** net graph: a graph where each node is a net
 ** multi path for multi generation/discrimination 
 ----
-What's a good network for each of the following problem?
 == Synthesis == 
 *[[DRAW]]
 *[[DeepStereo]]
+*superresolution
+*Rendering: [http://arxiv.org/pdf/1503.03167v4.pdf Deep Convolutional Inverse Graphics Network]
 == Correspondence ==
 * [[correspondence]]  
 
