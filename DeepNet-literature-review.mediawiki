@@ -42,6 +42,8 @@
 
 == Segmentation == 
 *CRF and deepNet
+**[http://jmlr.org/proceedings/papers/v32/pinheiro14.pdf ICML 2014 Recurrent Convolutional Neural Networks for Scene Labeling]
+***Compared to graphical model approaches relying on image segmentation, the prediction phase does not rely on any label space searching, since it requires only the forward evaluation of a function.
 **[http://www.robots.ox.ac.uk/~szheng/CRFasRNN.html CRF as RNN]
 **[http://arxiv.org/pdf/1503.02351.pdf Fully connected deep structured networks]
 **[http://arxiv.org/pdf/1504.01013v2.pdf Efficient Piecewise Training of Deep Structured Models for Semantic Segmentation]
