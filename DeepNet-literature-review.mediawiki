@@ -35,7 +35,7 @@
 == Synthesis == 
 *[[DRAW]]
 *[[DeepStereo]]
-*superresolution
+*[[superresolution]]
 *Rendering: [http://arxiv.org/pdf/1503.03167v4.pdf Deep Convolutional Inverse Graphics Network]
 == Correspondence ==
 * [[correspondence]]  
