@@ -130,3 +130,6 @@
 *image retrieval: input a sentence and find an image from database for you
 **Hinton: http://www.cs.toronto.edu/~fritz/absps/esann-deep-final.pdf
 ** a review in MM 14: http://research.larc.smu.edu.sg/mlg/papers/MM14-fp336-hoi.pdf
+*action recognition
+**CVPR 2015 Action Recognition with Trajectory-Pooled Deep-Convolutional Descriptors
+**2015 Compact CNN for Indexing Egocentric Videos
