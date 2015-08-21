@@ -7,6 +7,7 @@
 **RNN
 *efficienty
 == possible topics==
+*regularization to overcome adversarial examples
 *salient video object retrieval 
 *beautification 
 *Object instance/class discovery 
