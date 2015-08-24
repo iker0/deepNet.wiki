@@ -7,7 +7,7 @@
 **RNN
 *efficienty
 == possible topics==
-*regularization to overcome adversarial examples
+*regularization to overcome [http://www.iro.umontreal.ca/~memisevr/dlss2015/goodfellow_adv.pdf adversarial examples]
 *salient video object retrieval 
 *beautification 
 *Object instance/class discovery 
