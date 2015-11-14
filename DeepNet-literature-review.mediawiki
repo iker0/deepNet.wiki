@@ -41,6 +41,7 @@
 * Single image depth
 ** [https://sites.google.com/site/fayaoliu/ Learning Depth from Single Monocular Images Using Deep Convolutional Neural Fields]
 ** [http://www.cs.nyu.edu/~deigen/depth/ Depth map prediction from a single image using a multi-scale deep network]
+*** refine a coarse depth map by training an additional network which gets as inputs the coarse prediction and the input image
 *Single image flow
 **[[flowNet]]
 == Synthesis == 
