@@ -25,6 +25,7 @@
 **How strong is the representation power of deepNet? Is it possible to generate a new eye rectangle given an eye rectangle?
 *painting style transformation
 **combining [http://arxiv.org/pdf/1311.3715.pdf visual style recognition] and [[DRAW]] and TransferNet ?
+** 2015/11/14 somebody did this in Aug: http://arxiv.org/abs/1508.06576
 * highorder (scene, region, layout) regularized deepNet for unsupervised RGBD/pointCloud seg 
 ** 3-way RBM 
 ***[http://www.csri.utoronto.ca/~hinton/absps/ranzato_cvpr2010.pdf Hinton2010CVPR Modeling Pixel Means and Covariances Using Factorized Third-Order Boltzmann Machines]
