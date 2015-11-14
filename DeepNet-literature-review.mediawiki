@@ -38,6 +38,11 @@
 ** net graph: a graph where each node is a net
 ** multi path for multi generation/discrimination 
 ----
+* Single image depth
+** [https://sites.google.com/site/fayaoliu/ Learning Depth from Single Monocular Images Using Deep Convolutional Neural Fields]
+** [http://www.cs.nyu.edu/~deigen/depth/ Depth map prediction from a single image using a multi-scale deep network]
+*Single image flow
+**[[flowNet]]
 == Synthesis == 
 *[[DRAW]]
 *[[DeepStereo]]
