@@ -38,12 +38,18 @@
 ** net graph: a graph where each node is a net
 ** multi path for multi generation/discrimination 
 ----
+*surface normal
+** [http://www.cs.cmu.edu/~xiaolonw/publication.html CVPR15-Designing Deep Networks for Surface Normal Estimation]
 * Single image depth
 ** [https://sites.google.com/site/fayaoliu/ Learning Depth from Single Monocular Images Using Deep Convolutional Neural Fields]
 ** [http://www.cs.nyu.edu/~deigen/depth/ Depth map prediction from a single image using a multi-scale deep network]
 *** refine a coarse depth map by training an additional network which gets as inputs the coarse prediction and the input image
+**[http://www.cs.cmu.edu/~dfouhey/no3d/no3d.pdf Single Image 3D without a Single 3D Image]
+
 *Single image flow
 **[[flowNet]]
+**[http://arxiv.org/pdf/1505.00295v1.pdf Dense Optical Flow Prediction from a Static Image ICCV15]
+
 == Synthesis == 
 *[[DRAW]]
 *[[DeepStereo]]
@@ -53,6 +59,8 @@
 * [[correspondence]]  
 
 == Segmentation == 
+*Deep Joint Task Learning for Generic Object Extraction
+** jointly solve salient object localization and segmentation
 *Peng Wang, Xiaohui Shen, Zhe Lin, Scott Cohen, Brian Price, Alan Yuille, Joint Object and Part Segmentation using Deep Learned Potentials, arXiv:1505.00276
 **jointly train object and part 
 
