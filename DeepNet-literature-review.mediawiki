@@ -46,6 +46,9 @@
 *** refine a coarse depth map by training an additional network which gets as inputs the coarse prediction and the input image
 **[http://www.cs.cmu.edu/~dfouhey/no3d/no3d.pdf Single Image 3D without a Single 3D Image]
 
+*depth+normal+semantics
+**[http://www.cs.nyu.edu/~deigen/dnl/ ICCV15 Predicting Depth, Surface Normals and Semantic Labels with a Common Multi-Scale Convolutional Architecture]
+
 *Single image flow
 **[[flowNet]]
 **[http://arxiv.org/pdf/1505.00295v1.pdf Dense Optical Flow Prediction from a Static Image ICCV15]
