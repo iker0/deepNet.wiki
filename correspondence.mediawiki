@@ -4,3 +4,6 @@
 * stereo, optical flow, ...
 **[[flowNet]]
 **[[DeepStereo]]
+**[http://jzbontar.github.io/mc-cnn/ LeCun's CVPR15 mc-cnn] with code
+***top 1 on [http://vision.middlebury.edu/stereo/eval3/ middlebury stereo] as of 2015/11/22
+***top 1 on [http://www.cvlibs.net/datasets/kitti/eval_scene_flow.php?benchmark=stereo KITTI] as of 2015/11/22
