@@ -55,7 +55,7 @@
 **[https://staff.fnwi.uva.nl/s.l.pintea/dejavu/ ECCV14, not dnn though]
 
 *Scene flow 
-*[http://arxiv.org/pdf/1512.02134v1.pdf]
+**[http://arxiv.org/pdf/1512.02134v1.pdf]
 
 == Synthesis == 
 *[[DRAW]]
