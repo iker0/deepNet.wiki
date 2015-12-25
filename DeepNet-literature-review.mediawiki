@@ -58,6 +58,9 @@
 **[http://arxiv.org/pdf/1512.02134v1.pdf]
 
 == Synthesis == 
+* unsupervised approach: train a model to generate images from scratch, i.e. without an input image as reference
+* supervised approach: learn graphics codes and use a code and a reference image to generate novel images
+
 *[[DRAW]]
 *[[DeepStereo]]
 *[[superresolution]]
