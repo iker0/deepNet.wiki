@@ -61,6 +61,7 @@
 *[[DRAW]]
 *[[DeepStereo]]
 *[[superresolution]]
+*[[GAN]], [[LAPGAN]], [[DCGAN]]: jointly train a discriminative and a generative models. 
 *Rendering: [http://arxiv.org/pdf/1503.03167v4.pdf Deep Convolutional Inverse Graphics Network]
 == Correspondence ==
 * [[correspondence]]  
