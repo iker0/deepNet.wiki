@@ -1,2 +1,5 @@
 *http://arxiv.org/pdf/1506.05751v1.pdf
 *generate high-res image (64x64) using a coarse to fine structure, where each level of the pyramid is trained in a [[GAN]] fashion.
+**"images are complex and high dimensional, making them hard to model
+well. Given the difficulties of modeling entire scene at high-resolution,
+most existing approaches instead generate image patches."
