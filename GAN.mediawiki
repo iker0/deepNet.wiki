@@ -1,0 +1,3 @@
+*http://arxiv.org/pdf/1406.2661v1.pdf
+*jointly train two models: a generative model G that captures the data distribution, and a discriminative model D that estimates the probability that a sample came from the training data rather than G. The training
+procedure for G is to maximize the probability of D making a mistake.
