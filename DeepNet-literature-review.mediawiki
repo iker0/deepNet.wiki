@@ -69,7 +69,7 @@
 by inverting the discriminator in its current state.
 *Rendering: [http://arxiv.org/pdf/1503.03167v4.pdf Deep Convolutional Inverse Graphics Network]
 *[https://en.wikipedia.org/wiki/DeepDream DeepDream]
-**[https://github.com/eladhoffer/DeepDream.torch Torch DeapDream]
+**[https://github.com/eladhoffer/DeepDream.torch Torch DeepDream]
 == Correspondence ==
 * [[correspondence]]  
 
