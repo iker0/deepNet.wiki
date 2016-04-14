@@ -56,7 +56,8 @@
 
 *Scene flow 
 **[http://arxiv.org/pdf/1512.02134v1.pdf]
-
+== Action Recognition ==
+*[http://www.cs.berkeley.edu/~gkioxari/PersonNet/ R-CNNs for Pose Estimation and Action Detection]
 == Image Captioning == 
 *[http://cs.stanford.edu/people/karpathy/deepimagesent/ Neuraltalk2]
 == Synthesis == 
