@@ -61,6 +61,7 @@
 *[http://www.cs.berkeley.edu/~gkioxari/PersonNet/ R-CNNs for Pose Estimation and Action Detection]
 == Image Captioning == 
 *[http://cs.stanford.edu/people/karpathy/deepimagesent/ Neuraltalk2]
+*[https://github.com/jcjohnson/densecap DenseCap]
 == Synthesis == 
 * unsupervised approach: train a model to generate images from scratch, i.e. without an input image as reference
 * supervised approach: learn graphics codes and use a code and a reference image to generate novel images
