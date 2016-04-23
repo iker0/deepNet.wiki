@@ -10,3 +10,4 @@
 **[https://github.com/tensorflow/tensorflow/tree/master/tensorflow/examples/android Tensorflow on Android]
 **[http://wiki.jikexueyuan.com/project/tensorflow-zh/get_started/os_setup.html 中文設定]
 **[https://github.com/ethereon/caffe-tensorflow convert Caffe models to Tensorflow]
+*[https://github.com/rahulmohan/keras Keras]
