@@ -1,0 +1,6 @@
+*[http://kaiminghe.com/ilsvrc15/ilsvrc2015_deep_residual_learning_kaiminghe.pdf slide]
+*motivating question: why deeper nets (e.g. 34 layers) do not work better than shallow ones (e.g. 18 layers) in practice
+*idea: 
+** if setting extra layers as identity, the two nets should be the same. Hence, the problem of deep nets is hard to determine good weights
+** instead of learning the mapping from x to F(x), the output of a stack of layers, learn a mapping from x to F(x)+x. 
+*** This is easier to learn because if output=input, simply let F(x) to be identity (i.e. all weights=0). If output~input, only a small fluctuation needs to be learnt.
