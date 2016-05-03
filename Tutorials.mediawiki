@@ -15,3 +15,4 @@
 == Torch == 
 *[https://github.com/torch/torch7/blob/master/doc/tensor.md tensor, the most important class in Torch]
 *[https://github.com/torch/nn/blob/master/doc/index.md nn Neural Network package]
+*[http://arxiv.org/pdf/1511.07889v2.pdf Torch RNN package]
