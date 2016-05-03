@@ -125,6 +125,7 @@ by inverting the discriminator in its current state.
 *RNN to replace CNN
 **[http://arxiv.org/pdf/1505.00393.pdf ReNet]
 == Influential ==
+*[[ResNet]]: allowing super deep e.g., 152-layer net
 *[http://arxiv.org/abs/1411.4038 FCN (Fully convolutional Network) for segmentation]
 **2014 Nov
 **A similar segmentation paper also in 2014: Fully Convolutional Neural Networks for Crowd Segmentation
