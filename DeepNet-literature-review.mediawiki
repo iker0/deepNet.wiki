@@ -77,7 +77,8 @@ by inverting the discriminator in its current state.
 **[https://github.com/eladhoffer/DeepDream.torch Torch DeepDream]
 == Correspondence ==
 * [[correspondence]]  
-
+== Efficiency ==
+* [http://arxiv.org/abs/1603.05279 XNOR-Net]
 == Segmentation == 
 *Deep Joint Task Learning for Generic Object Extraction
 ** jointly solve salient object localization and segmentation
