@@ -1,4 +1,6 @@
 *[http://arxiv.org/pdf/1404.7828v4.pdf review of 888 papers until 2014 in 35 pages]
+== key words == 
+[[BatchNorm]]
 == general questions ==
 *What's a good network for a CV problem? E.g., on comp. photography
 *How to generalize the trained model given a fixed number of training data? 
