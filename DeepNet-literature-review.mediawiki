@@ -160,7 +160,7 @@ by inverting the discriminator in its current state.
 ** patch-training and image-testing strategy 
 
 *[[DBN]]
-
+*[http://followwar.blogspot.com/2015/12/deep-learning-dropout.html dropout]
 == Other ==
 *Face
 ** facial point detection
