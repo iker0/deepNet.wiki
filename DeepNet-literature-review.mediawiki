@@ -74,7 +74,7 @@
 *[[DRAW]]
 *[[DeepStereo]]
 *[[superresolution]]
-*[[GAN]], [[LAPGAN]], [[DCGAN]]: jointly train a discriminative and a generative models. 
+*[[GANs]]: jointly train a discriminative and a generative models. 
 **[http://arxiv.org/pdf/1511.05666v3.pdf Yann's ICLR superresolution]: The main difference is that in our case ... the “fake” samples are generated
 by inverting the discriminator in its current state.
 *Rendering: [http://arxiv.org/pdf/1503.03167v4.pdf Deep Convolutional Inverse Graphics Network]
