@@ -77,6 +77,7 @@
 *[[GANs]]: jointly train a discriminative and a generative models. 
 **[http://arxiv.org/pdf/1511.05666v3.pdf Yann's ICLR superresolution]: The main difference is that in our case ... the “fake” samples are generated
 by inverting the discriminator in its current state.
+**[[Plug and Play Generative Networks]]
 *Rendering: [http://arxiv.org/pdf/1503.03167v4.pdf Deep Convolutional Inverse Graphics Network]
 *[https://en.wikipedia.org/wiki/DeepDream DeepDream]
 **[https://github.com/eladhoffer/DeepDream.torch Torch DeepDream]
