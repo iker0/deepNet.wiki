@@ -85,6 +85,8 @@
 == Efficiency ==
 * [http://arxiv.org/abs/1603.05279 XNOR-Net]
 == Segmentation == 
+*deep learning on 3D graph
+**[SyncSpecCNN: Synchronized Spectral CNN for 3D Shape Segmentation https://arxiv.org/pdf/1612.00606v1.pdf]
 *Deep Joint Task Learning for Generic Object Extraction
 ** jointly solve salient object localization and segmentation
 *Peng Wang, Xiaohui Shen, Zhe Lin, Scott Cohen, Brian Price, Alan Yuille, Joint Object and Part Segmentation using Deep Learned Potentials, arXiv:1505.00276
