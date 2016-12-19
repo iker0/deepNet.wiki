@@ -2,5 +2,7 @@
 
 * [Conditional GAN](https://arxiv.org/pdf/1411.1784.pdf): the conditional version of generative adversarial nets, which can be constructed by simply feeding the data, y, we wish to condition on to both the generator and discriminator. We show that this model
 can generate MNIST digits conditioned on class labels.
-
+* [CoGAN](http://papers.nips.cc/paper/6544-total-variation-classes-beyond-1d-minimax-rates-and-the-limitations-of-linear-smoothers.pdf): Generate a pair of images
+* [Semantic Segmentation using Adversarial Networks](https://arxiv.org/pdf/1611.08408.pdf): We train a convolutional semantic segmentation network along with an adversarial network that discriminates segmentation maps coming either from the ground truth or from the segmentation network.
+* [Improved techniques for training GANs](http://papers.nips.cc/paper/6125-robust-k-means-a-theoretical-revisit.pdf): Ian Goodfellow's summary in 2016 NIPS
 * Current challenge: hard to train. (Why?)
