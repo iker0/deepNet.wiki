@@ -8,7 +8,9 @@
 *How to cleverly combine DNN with probabilistic models and prior knowledge?
 *Is DNN only able to extract low-level features but not able to do complex reasoning? 
 **RNN
+**when a computer can generate a video sequence given an image, complete a novel given a sentence, it can CREATE or simultate the universe!
 *efficienty
+
 == possible topics==
 *regularization to overcome [http://www.iro.umontreal.ca/~memisevr/dlss2015/goodfellow_adv.pdf adversarial examples]
 *salient video object retrieval 
