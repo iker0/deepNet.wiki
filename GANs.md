@@ -7,6 +7,6 @@ can generate MNIST digits conditioned on class labels.
 * [Semantic Segmentation using Adversarial Networks](https://arxiv.org/pdf/1611.08408.pdf): We train a convolutional semantic segmentation network along with an adversarial network that discriminates segmentation maps coming either from the ground truth or from the segmentation network.
 * [Improved techniques for training GANs](http://papers.nips.cc/paper/6125-robust-k-means-a-theoretical-revisit.pdf): Ian Goodfellow's summary in 2016 NIPS
 * [Generating Videos with Scene Dynamics](http://web.mit.edu/vondrick/tinyvideo/paper.pdf)
- - generate background and foreground separately and combine them with a mask
+ - generate 2D background and 2D+T foreground separately and combine them with a mask
  - [project page](http://web.mit.edu/vondrick/tinyvideo/)
 * Current challenge: hard to train. (Why?)
