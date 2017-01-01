@@ -8,6 +8,7 @@
 *[https://sites.google.com/site/deeplearningcvpr2014/ CVPR 2014 tutorials] 
 *[http://www.deeplearningbook.org/ bengio's MIT book]
 **[http://www.deeplearningbook.org/contents/regularization.html regularization]
+**[https://github.com/exacity/deeplearningbook-chinese Chinese version]
 *[http://www.nature.com/nature/journal/v521/n7553/full/nature14539.html Nature 2015]
 *[http://web.stanford.edu/class/cs294a/sparseAutoencoder.pdf Ng's sparse autoencoder]
 *[http://deeplearning.net/tutorial/ deeplearning.net]
