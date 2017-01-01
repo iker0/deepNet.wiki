@@ -69,6 +69,10 @@
 == Multitask ==
 *[https://arxiv.org/abs/1606.09282 Learning without Forgetting]
 ** could replace fine tuning
+== Video Prediction== 
+*[http://cs.nyu.edu/~mathieu/iclr2016.html ICLR 2016 DEEP MULTI-SCALE VIDEO PREDICTION BEYOND
+MEAN SQUARE ERROR]
+
 == Synthesis == 
 * unsupervised approach: train a model to generate images from scratch, i.e. without an input image as reference
 * supervised approach: learn graphics codes and use a code and a reference image to generate novel images
