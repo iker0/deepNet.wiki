@@ -1,5 +1,6 @@
 [[GAN]], [[LAPGAN]], [[DCGAN]], [[biGAN]]
 
+* [Energy-Based GAN](https://arxiv.org/pdf/1609.03126.pdf): Use auto-encoder as D
 * [Conditional GAN](https://arxiv.org/pdf/1411.1784.pdf): the conditional version of generative adversarial nets, which can be constructed by simply feeding the data, y, we wish to condition on to both the generator and discriminator. We show that this model
 can generate MNIST digits conditioned on class labels.
  * A set of applications of Conditional GAN: [Image-to-Image Translation with Conditional Adversarial Networks](https://github.com/phillipi/pix2pix)
