@@ -72,7 +72,9 @@
 == Video Prediction== 
 *[http://web.mit.edu/vondrick/tinyvideo/paper.pdf Generating Videos with Scene Dynamics]
 *[http://cs.nyu.edu/~mathieu/iclr2016.html ICLR 2016 DEEP MULTI-SCALE VIDEO PREDICTION BEYOND MEAN SQUARE ERROR]: given a sequence of images, interpolate one frame, Torch [https://github.com/coupriec/VideoPredictionICLR2016 code] available 
-*[https://openreview.net/pdf?id=B1ewdt9xe ICLR 2017 DEEP PREDICTIVE CODING NETWORKS FOR VIDEO PREDICTION AND UNSUPERVISED LEARNING]: with [https://github.com/coxlab/prednet Theano] and [https://github.com/e-lab/torch-prednet Torch] code available
+*[https://openreview.net/pdf?id=B1ewdt9xe ICLR 2017 DEEP PREDICTIVE CODING NETWORKS FOR VIDEO PREDICTION AND UNSUPERVISED LEARNING]
+** with [https://github.com/coxlab/prednet Theano] and [https://github.com/e-lab/torch-prednet Torch] code available
+** [https://openreview.net/forum?id=B1ewdt9xe peer review] 
 *[https://arxiv.org/pdf/1606.07873v1.pdf ECCV 2016 An Uncertain Future: Forecasting from Static Images using Variational Autoencoders]
 *[https://arxiv.org/pdf/1610.00696.pdf google2016 Deep Visual Foresight for Planning Robot Motion]: with [https://sites.google.com/site/brainrobotdata/ dataset]
 
