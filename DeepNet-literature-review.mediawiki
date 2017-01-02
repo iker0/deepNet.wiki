@@ -74,10 +74,12 @@
 *[http://cs.nyu.edu/~mathieu/iclr2016.html ICLR 2016 DEEP MULTI-SCALE VIDEO PREDICTION BEYOND MEAN SQUARE ERROR]: given a sequence of images, interpolate one frame, Torch [https://github.com/coupriec/VideoPredictionICLR2016 code] available 
 *[https://openreview.net/pdf?id=B1ewdt9xe ICLR 2017 DEEP PREDICTIVE CODING NETWORKS FOR VIDEO PREDICTION AND UNSUPERVISED LEARNING]
 ** with [https://github.com/coxlab/prednet Theano] and [https://github.com/e-lab/torch-prednet Torch] code available
+**Multi-timestep ahead predictions is made by recursively feeding predictions back into the model. Cool results on KITTI driving dataset
 ** [https://openreview.net/forum?id=B1ewdt9xe peer review] 
 *[https://arxiv.org/pdf/1606.07873v1.pdf ECCV 2016 An Uncertain Future: Forecasting from Static Images using Variational Autoencoders]
 *[https://arxiv.org/pdf/1610.00696.pdf google2016 Deep Visual Foresight for Planning Robot Motion]: with [https://sites.google.com/site/brainrobotdata/ dataset]
-
+*[https://arxiv.org/pdf/1502.04681v3.pdf Unsupervised Learning of Video Representations using LSTMs]: frames to predict frames; [https://github.com/emansim/unsupervised-videos the code and the moving MNIST dataset]
+*[https://arxiv.org/pdf/1511.06309v5.pdf SPATIO-TEMPORAL VIDEO AUTOENCODER WITH DIFFERENTIABLE MEMORY]: frames to predict a frame [https://github.com/viorik/ConvLSTM (code)]
 == Synthesis == 
 * unsupervised approach: train a model to generate images from scratch, i.e. without an input image as reference
 * supervised approach: learn graphics codes and use a code and a reference image to generate novel images
