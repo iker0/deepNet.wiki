@@ -11,6 +11,7 @@ given text descriptions, and Stage-II GAN corrects the defects in Stage-I result
 * [Generating Videos with Scene Dynamics](http://web.mit.edu/vondrick/tinyvideo/paper.pdf)
  - generate 2D background and 2D+T foreground separately and combine them with a mask
  - [project page](http://web.mit.edu/vondrick/tinyvideo/)
+*[3D GAN](http://3dgan.csail.mit.edu/)
 * Current challenge: hard to train. (Why?)
 
 
