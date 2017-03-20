@@ -9,9 +9,15 @@ given text descriptions, and Stage-II GAN corrects the defects in Stage-I result
 * [Semantic Segmentation using Adversarial Networks](https://arxiv.org/pdf/1611.08408.pdf): We train a convolutional semantic segmentation network along with an adversarial network that discriminates segmentation maps coming either from the ground truth or from the segmentation network.
 * [Improved techniques for training GANs](http://papers.nips.cc/paper/6125-robust-k-means-a-theoretical-revisit.pdf): Ian Goodfellow's summary in 2016 NIPS, with [code](https://github.com/openai/improved-gan)
 * [Generating Videos with Scene Dynamics](http://web.mit.edu/vondrick/tinyvideo/paper.pdf)
- - generate 2D background and 2D+T foreground separately and combine them with a mask
- - [project page](http://web.mit.edu/vondrick/tinyvideo/)
-*[3D GAN](http://3dgan.csail.mit.edu/)
+    *    generate 2D background and 2D+T foreground separately and combine them with a mask
+    *    [project page](http://web.mit.edu/vondrick/tinyvideo/)
+
+* [3D GAN](http://3dgan.csail.mit.edu/)
+
+* [GAN to train a denoiser](https://arxiv.org/pdf/1702.00403.pdf) 
+    *    Train a denoiser to clean up astronomical images
+    *    Insight: GAN can be used to replace **ANY** traditional heuristic loss. For example, traditional deep neural network denoiser may evaluate the L1 difference between GroundTruthCleanImage and DenoisedImage; now we can adopt GAN by simply adding a discriminator to improve the denoiser learning. 
+
 * Current challenge: hard to train. (Why?)
 
 
