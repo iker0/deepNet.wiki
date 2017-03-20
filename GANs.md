@@ -17,6 +17,7 @@ given text descriptions, and Stage-II GAN corrects the defects in Stage-I result
 * [GAN to train a denoiser](https://arxiv.org/pdf/1702.00403.pdf) 
     *    Train a denoiser to clean up astronomical images
     *    Insight: GAN can be used to replace **ANY** traditional heuristic loss. For example, traditional deep neural network denoiser may evaluate the L1 difference between GroundTruthCleanImage and DenoisedImage; now we can adopt GAN by simply adding a discriminator to improve the denoiser learning. 
+         * This trick is particularly useful for training network that generates high dimensional output e.g., images or videos; for networks that generate a classification label or a regression score for an image, this may not provide much improvement. 
 
 * Current challenge: hard to train. (Why?)
 
