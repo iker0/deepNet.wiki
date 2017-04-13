@@ -13,6 +13,10 @@
 *[http://web.stanford.edu/class/cs294a/sparseAutoencoder.pdf Ng's sparse autoencoder]
 *[http://deeplearning.net/tutorial/ deeplearning.net]
 *[https://gallery.mailchimp.com/dc3a7ef4d750c0abfc19202a3/files/Machine_Learning_Yearning_V0.5_01.pdf Ng's book]
+== PyTorch == 
+*dynamic graph
+*[http://pytorch.org/]
+*[https://github.com/pytorch/tutorials]
 == Torch == 
 *[https://github.com/torch/torch7/blob/master/doc/tensor.md tensor, the most important class in Torch]
 *[https://github.com/torch/nn/blob/master/doc/index.md nn Neural Network package]
