@@ -1,0 +1,4 @@
+*[https://arxiv.org/pdf/1611.05009.pdf paper]
+*[https://github.com/griegler/octnet code]
+*high resolution seg
+*octrees where each leaf node stores a pooled feature representation
