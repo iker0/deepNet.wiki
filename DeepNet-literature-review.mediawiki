@@ -101,6 +101,8 @@
 *[https://arxiv.org/abs/1701.02965]
 == Segmentation == 
 *deep learning on 3D graph
+**[[PointNet (CVPR2017)]]
+**[[Spectral Graph CNN (NIPS2016)]]
 **[https://arxiv.org/pdf/1612.00606v1.pdf SyncSpecCNN: Synchronized Spectral CNN for 3D Shape Segmentation]
 **[[OctNet: Learning Deep 3D Representations at High Resolutions]]
 *[https://arxiv.org/pdf/1608.05442.pdf Semantic Understanding of Scenes through the ADE20K Dataset]
