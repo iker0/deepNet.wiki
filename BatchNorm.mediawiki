@@ -2,3 +2,5 @@ Whitening to avoid wrong magnitude of information being passed along to the next
 
 Poorly initialized networks were having a hard time flowing information through the networks.
 “BatchNorm” involves using a normalization layer after each convolutional and/or fully-connected layer in a deep network. This normalization layer whitens the data by subtracting a mean and dividing by a standard deviation
+
+*2017 June. Replaced by [[SELU]]?
