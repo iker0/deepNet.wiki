@@ -1,3 +1,4 @@
 *http://stanford.edu/~rqi/pointnet/
 *consume 3d point cloud and produce labels for all points.
 *doesn't use CNN but MLP
+*[https://arxiv.org/abs/1706.02413 Point++] Stack多個PointNet架構，並提出了有效Hierarchical Grouping的方式，取出Low-Level to High-Level的特徵，對於Local Feature Representation有了更好的學習方式
