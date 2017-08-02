@@ -101,6 +101,7 @@
 == Intrinsic image == 
 *[https://arxiv.org/abs/1701.02965]
 == Segmentation == 
+*[[Mask R-CNN 2017]]
 *deep learning on 3D graph
 **[[PointNet (CVPR2017)]]
 **[[Spectral Graph CNN (NIPS2016)]]
