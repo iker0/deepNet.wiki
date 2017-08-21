@@ -13,3 +13,4 @@
 *[https://github.com/rahulmohan/keras Keras]
 *[https://github.com/tiny-dnn/tiny-dnn tiny-dnn: header-only deep learning library]
 *[https://github.com/NVIDIA/DIGITS nVidia DIGITS]
+*[https://dl.sony.com/ Sony's NN GUI]
