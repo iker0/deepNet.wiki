@@ -17,6 +17,8 @@
 == TensorFlow == 
 *[http://www.stanford.edu/class/cs20si/syllabus.html Stanford cs20si]
 *[https://github.com/vahidk/EffectiveTensorflow Effective Tensorflow]
+== Keras ==
+*[https://github.com/fchollet/deep-learning-with-python-notebooks Sample codes in Francois Chollet's book]
 == PyTorch == 
 *dynamic graph
 *[http://pytorch.org/]
