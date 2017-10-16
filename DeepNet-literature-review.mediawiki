@@ -64,6 +64,10 @@
 **[http://arxiv.org/pdf/1512.02134v1.pdf]
 == Action Recognition ==
 *[http://www.cs.berkeley.edu/~gkioxari/PersonNet/ R-CNNs for Pose Estimation and Action Detection]
+== Reinforcement learning ==
+*[https://arxiv.org/pdf/1710.02298.pdf Rainbow: Combining Improvements in Deep Reinforcement Learning]
+**Achieve state-of-the-art by combining several value-based methods in the Q-learning family.
+**have not considered purely policy-based RL algorithms such as trust-region policy optimisation nor actor-critic methods.
 == Image Captioning == 
 *[http://cs.stanford.edu/people/karpathy/deepimagesent/ Neuraltalk2]
 *[https://github.com/jcjohnson/densecap DenseCap]
