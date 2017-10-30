@@ -2,3 +2,4 @@
 *consume 3d point cloud and produce labels for all points. 精度將不受voxel size限制
 *doesn't use CNN but MLP
 *PointNet無視局部空間結構。 [https://arxiv.org/abs/1706.02413 Point++] Stack多個PointNet架構，並提出了有效Hierarchical Grouping的方式，取出Low-Level to High-Level的特徵，對於Local Feature Representation有了更好的學習方式
+*[https://www.vision.rwth-aachen.de/media/papers/PID4967025.pdf B. Leibe's improvment]
