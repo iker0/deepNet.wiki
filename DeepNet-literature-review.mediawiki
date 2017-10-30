@@ -118,6 +118,7 @@
 **jointly train object and part 
 *[http://mi.eng.cam.ac.uk/projects/segnet/tutorial.html 2015 SegNet]
 *[http://liangchiehchen.com/projects/DeepLab.html Deeplab,v1,v2,v3]
+*[https://arxiv.org/pdf/1710.00132.pdf Pixel-Voxel net] 
 *CRF and deepNet
 **[http://jmlr.org/proceedings/papers/v32/pinheiro14.pdf ICML 2014 Recurrent Convolutional Neural Networks for Scene Labeling]
 ***Compared to graphical model approaches relying on image segmentation, the prediction phase does not rely on any label space searching, since it requires only the forward evaluation of a function.
