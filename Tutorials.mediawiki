@@ -1,4 +1,5 @@
 *[https://arxiv.org/pdf/1703.09039v2.pdf Efficient Processing of Deep Neural Networks:A Tutorial and Survey 2017] hardware perspective as well
+*[https://drive.google.com/file/d/0B_j5EZzjlxchV2l3TGJPdTljM1k/view Deep Reinforcement Learning, Decision Making, and Control] Sergey Levine and Chelsea Finn's ICML 2017 Tutorial
 *[http://theorangeduck.com/page/neural-network-not-working?utm_campaign=Revue+newsletter&utm_medium=Newsletter&utm_source=The+Wild+Week+in+AI My Neural Network isn't working! What should I do?]
 *[https://sites.google.com/view/seq2seq-icml17/ 2017 ICML Sequence to Sequence]
 *[https://sites.google.com/site/deeplearningsummerschool/schedule 2015 summer school]
