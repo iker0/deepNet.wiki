@@ -9,6 +9,7 @@ Welcome to the deepNet wiki!
 ***[http://www.google.com  a link to google]
 ----
 *[[DeepNet literature review]]
+*[[Datasets]]
 *[[DeepNet Resource]]
 *[[Tutorials]]
 *[[Blogers]]
