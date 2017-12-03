@@ -160,6 +160,9 @@
 *RNN to replace CNN
 **[http://arxiv.org/pdf/1505.00393.pdf ReNet]
 == Influential ==
+*[https://photos.google.com/share/AF1QipNRXiNDP9tw-B_kyKk4hnXL_N283IaWNxSYH7jtAN1N0m62Uydh3MnpWFPh2GQYUw?key=STNBSU5XRkpKLXBSbmE2Um9GbGRUSm9aME1naFF3 Squeeze-and-Excitation networks]: (ILSVRC 2017 winner) at CVPR2017
+**A squeeze-and-excitation module to estimate the importance of each feature map
+**Can enhance Residual Module and Inception Module
 *[[ResNet]]: allowing super deep e.g., 152-layer net
 *[http://arxiv.org/abs/1411.4038 FCN (Fully convolutional Network) for segmentation]
 **2014 Nov
