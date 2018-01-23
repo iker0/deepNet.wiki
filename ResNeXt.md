@@ -1,0 +1,2 @@
+* ResNet搭成的模型不易generalize到別的dataset.因為太多超參數。ResNeXt提出更通用的模塊。采用多分支的同构结构
+* 提出用cardinality來衡量模型能力。增加網路cardinality比增加深度和廣度都更能提升精度。Cardinality: 同一層增加多種表達方式(path)
