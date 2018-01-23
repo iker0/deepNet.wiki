@@ -165,6 +165,7 @@
 **A squeeze-and-excitation module to estimate the importance of each feature map
 **By adding a branch to learn the weight of each map, Residual Module and Inception Module can be enhanced
 *[[ResNet]]: allowing super deep e.g., 152-layer net
+**[[ResNeXt]]: generalize ResNet to avoid hyperparameters tuning
 *[http://arxiv.org/abs/1411.4038 FCN (Fully convolutional Network) for segmentation]
 **2014 Nov
 **A similar segmentation paper also in 2014: Fully Convolutional Neural Networks for Crowd Segmentation
